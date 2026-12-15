@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.DS_Store
+.gradio/
+sentiment_export.json
+sentiment_export.csv
+*.log
+nltk_data/
+akshat.cpp
